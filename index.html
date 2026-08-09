@@ -2,219 +2,384 @@
 <html lang="ar" dir="rtl">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>مطعم النيل</title>
+<title>مطعم النيل</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<style>
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f3e7d3;
-            color: #292929;
-        }
+*{
+    box-sizing:border-box;
+}
 
-        .hero {
-            background: linear-gradient(135deg, #5b160f, #a8321c);
-            color: white;
-            padding-bottom: 70px;
-        }
+html{
+    scroll-behavior:smooth;
+}
 
-        nav {
-            padding: 20px;
-            display: flex;
-            justify-content: space-between;
-        }
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f3e7d3;
+    color:#33251f;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-        }
+/* الهيدر */
 
-        .hero-content {
-            text-align: center;
-            padding: 90px 20px 30px;
-        }
+.hero{
+    min-height:560px;
+    color:white;
+    background:
+    linear-gradient(135deg,#43150f,#a8321c);
+}
 
-        .hero-content h1 {
-            font-size: 42px;
-        }
+nav{
+    padding:22px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
 
-        .button {
-            display: inline-block;
-            padding: 12px 22px;
-            border-radius: 12px;
-            background: #a8321c;
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-        }
+.logo{
+    font-size:21px;
+    font-weight:bold;
+}
 
-        .hero .button {
-            background: #fff1dc;
-            color: #7b2115;
-        }
+nav a{
+    color:white;
+    text-decoration:none;
+}
 
-        .section {
-            padding: 60px 20px;
-            text-align: center;
-        }
+.hero-content{
+    text-align:center;
+    padding:120px 20px;
+}
 
-        .section h2 {
-            color: #7b2115;
-        }
+.hero-content h1{
+    font-size:46px;
+    margin:0 0 15px;
+}
 
-        .menu {
-            max-width: 1000px;
-            margin: 30px auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
+.hero-content p{
+    font-size:19px;
+    margin-bottom:30px;
+}
 
-        .food {
-            background: #fff8ed;
-            padding: 20px;
-            border-radius: 18px;
-            box-shadow: 0 5px 18px rgba(0,0,0,.12);
-        }
+.button{
+    display:inline-block;
+    padding:13px 25px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+    background:#a8321c;
+    color:white;
+}
 
-        .food-image {
-            background: #f1ddc4;
-            border-radius: 14px;
-            padding: 25px;
-            font-size: 55px;
-        }
+.hero .button{
+    background:#fff1dc;
+    color:#7b2115;
+}
 
-        .food strong {
-            display: block;
-            color: #a8321c;
-            margin: 10px;
-        }
+/* الأقسام */
 
-        .about {
-            background: #ead4b8;
-        }
+.section{
+    padding:70px 20px;
+    text-align:center;
+}
 
-        footer {
-            background: #35100c;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-    </style>
+.section h2{
+    color:#7b2115;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.menu{
+    max-width:1050px;
+    margin:35px auto;
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.food{
+    background:#fff8ed;
+    padding:22px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(70,35,15,.12);
+}
+
+.food-image{
+    height:150px;
+    background:#efd8bc;
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:70px;
+    margin-bottom:18px;
+}
+
+.food h3{
+    font-size:22px;
+}
+
+.food p{
+    color:#6b625a;
+}
+
+.food strong{
+    display:block;
+    color:#a8321c;
+    font-size:19px;
+    margin:15px;
+}
+
+.about{
+    background:#e6ccb0;
+}
+
+.about p{
+    max-width:650px;
+    margin:auto;
+    font-size:17px;
+}
+
+.contact{
+    background:#f3e7d3;
+}
+
+footer{
+    background:#35100c;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+footer p{
+    margin:5px;
+}
+
+/* الهاتف */
+
+@media(max-width:600px){
+
+    .hero-content{
+        padding:100px 20px;
+    }
+
+    .hero-content h1{
+        font-size:36px;
+    }
+
+    nav{
+        padding:18px 15px;
+    }
+
+    .logo{
+        font-size:18px;
+    }
+
+}
+
+</style>
 </head>
+
 
 <body>
 
+
 <header class="hero">
 
-    <nav>
-        <strong>🍽️ مطعم النيل</strong>
-        <a href="#contact">تواصل معنا</a>
-    </nav>
+<nav>
 
-    <div class="hero-content">
-        <h1>طعم سوداني أصيل</h1>
+<div class="logo">
+🍽️ مطعم النيل
+</div>
 
-        <p>
-            أكلات سودانية شهية وطازجة ❤️
-        </p>
+<a href="#contact">
+تواصل معنا
+</a>
 
-        <a class="button" href="#menu">
-            شاهد القائمة
-        </a>
-    </div>
+</nav>
+
+
+<div class="hero-content">
+
+<h1>
+طعم سوداني أصيل
+</h1>
+
+<p>
+أكلات سودانية شهية وطازجة ومجهزة بحب ❤️
+</p>
+
+<a class="button" href="#menu">
+شاهد القائمة
+</a>
+
+</div>
 
 </header>
 
 
+
 <section id="menu" class="section">
 
-    <h2>🍛 قائمتنا</h2>
+<h2>
+🍛 قائمتنا
+</h2>
 
-    <div class="menu">
-
-        <div class="food">
-            <div class="food-image">🍛</div>
-            <h3>ملاح التقلية</h3>
-            <p>وجبة سودانية تقليدية بطعم أصيل.</p>
-            <strong>5,000 جنيه</strong>
-
-            <a class="button"
-               href="https://wa.me/249000000000">
-                اطلب الآن
-            </a>
-        </div>
+<p>
+اختر وجبتك المفضلة
+</p>
 
 
-        <div class="food">
-            <div class="food-image">🍗</div>
-            <h3>دجاج مشوي</h3>
-            <p>دجاج مشوي بتتبيلة خاصة.</p>
-            <strong>7,000 جنيه</strong>
-
-            <a class="button"
-               href="https://wa.me/249000000000">
-                اطلب الآن
-            </a>
-        </div>
+<div class="menu">
 
 
-        <div class="food">
-            <div class="food-image">🍚</div>
-            <h3>أرز باللحم</h3>
-            <p>أرز متبل مع لحم طازج.</p>
-            <strong>8,000 جنيه</strong>
+<div class="food">
 
-            <a class="button"
-               href="https://wa.me/249000000000">
-                اطلب الآن
-            </a>
-        </div>
+<div class="food-image">
+🍛
+</div>
 
-    </div>
+<h3>
+ملاح التقلية
+</h3>
+
+<p>
+وجبة سودانية تقليدية بطعم أصيل.
+</p>
+
+<strong>
+5,000 جنيه
+</strong>
+
+<a class="button"
+href="https://wa.me/249000000000">
+
+اطلب الآن
+
+</a>
+
+</div>
+
+
+
+<div class="food">
+
+<div class="food-image">
+🍗
+</div>
+
+<h3>
+دجاج مشوي
+</h3>
+
+<p>
+دجاج مشوي بتتبيلة خاصة.
+</p>
+
+<strong>
+7,000 جنيه
+</strong>
+
+<a class="button"
+href="https://wa.me/249000000000">
+
+اطلب الآن
+
+</a>
+
+</div>
+
+
+
+<div class="food">
+
+<div class="food-image">
+🍚
+</div>
+
+<h3>
+أرز باللحم
+</h3>
+
+<p>
+أرز متبل مع لحم طازج.
+</p>
+
+<strong>
+8,000 جنيه
+</strong>
+
+<a class="button"
+href="https://wa.me/249000000000">
+
+اطلب الآن
+
+</a>
+
+</div>
+
+
+</div>
 
 </section>
+
 
 
 <section class="about section">
 
-    <h2>👨‍🍳 عن مطعم النيل</h2>
+<h2>
+👨‍🍳 عن مطعم النيل
+</h2>
 
-    <p>
-        نقدم أكلات سودانية بطابع عصري،
-        ونهتم بجودة الطعام والخدمة.
-    </p>
+<p>
+نقدم أكلات سودانية بطابع عصري،
+ونهتم بجودة الطعام والخدمة.
+</p>
+
+</section>
+
+
+
+<section id="contact" class="contact section">
+
+<h2>
+📞 تواصل معنا
+</h2>
+
+<p>
+للحجز والطلبات تواصل معنا مباشرة.
+</p>
+
+<br>
+
+<a class="button"
+href="https://wa.me/249000000000">
+
+💬 واتساب
+
+</a>
 
 </section>
 
-
-<section id="contact" class="section">
-
-    <h2>📞 تواصل معنا</h2>
-
-    <p>للحجز والطلبات تواصل معنا مباشرة.</p>
-
-    <a class="button" href="https://wa.me/249000000000">
-        💬 واتساب
-    </a>
-
-</section>
 
 
 <footer>
 
-    <p>© 2026 مطعم النيل</p>
+<p>
+© 2026 مطعم النيل
+</p>
 
-    <p>تصميم وتطوير أحمد 👨‍💻</p>
+<p>
+تصميم وتطوير أحمد 👨‍💻
+</p>
 
 </footer>
+
 
 </body>
 </html>
